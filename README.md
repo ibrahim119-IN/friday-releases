@@ -32,12 +32,12 @@ Friday Setup verifies the pinned release manifest, archive size, and SHA-256 dig
 
 ## Windows security notice
 
-The first public preview is not yet Authenticode-signed, so Microsoft Defender SmartScreen may display an **Unknown publisher** warning. Download Friday only from this repository and verify its SHA-256 checksum before running it.
+The current preview is not yet Authenticode-signed, so Microsoft Defender SmartScreen may display an **Unknown publisher** warning. Download Friday only from this repository and verify its SHA-256 checksum before running it.
 
 For `Friday-Setup-1.0.0.exe`, the expected SHA-256 is:
 
 ```text
-28ec45acad96c724773ef323263704c33176a540ab2d4d100c48e82124902756
+ca84d98e864b7ced6b15fd708d505fcdea1905638b2b25fc3ebce8c531be6a4e
 ```
 
 PowerShell verification:
